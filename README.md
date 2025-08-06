@@ -85,7 +85,22 @@ Gemma 3n is Google’s groundbreaking on-device AI model that brings real-time, 
    - Open the project in Android Studio.
    - Let the Gradle sync and build complete.
 
-3. **Run the App**
+3. **Setup Gemma Model on Device**
+
+   First create gemma directory:
+
+   ```bash
+   adb shell mkdir -p /data/local/tmp/gemma
+   ```
+
+   To copy model and tokenizer:
+
+   ```bash
+   # Copy the main model file
+   adb push /path/to/gemma-3n-E2B-it-int4.task /data/local/tmp/gemma/
+   ```
+
+4. **Run the App**
    - Deploy the app on an emulator or any Android device.
    - On launch, select your desired language (English or Hindi), then enjoy the bilingual chat experience powered by Gemma 3n.
 
